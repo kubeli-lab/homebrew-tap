@@ -1,6 +1,6 @@
 cask "tunnelbar" do
-  version "0.2.1"
-  sha256 "9fc67a3412e4ec2911565381fe5fff11db4f149c3df64ff6f929fe40795d7db0"
+  version "0.2.2"
+  sha256 "a67825980bf1470387d95cfdf33e7d395746f382ff8bb40021a7e0a55a261418"
 
   url "https://github.com/kubeli-lab/tunnelbar/releases/download/v#{version}/TunnelBar-#{version}.zip"
   name "TunnelBar"
